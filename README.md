@@ -5,17 +5,6 @@ This repo is dedicated to my journey of mastering **Data Structures & Algorithms
 
 ---
 
-## 🚀 Table of Contents
-- [About](#about)
-- [Learning C](#learning-c)
-- [DSA Implementations](#dsa-implementations)
-- [Interactive Challenges](#interactive-challenges)
-- [Technologies Used](#technologies-used)
-- [Contributing](#contributing)
-- [Contact](#contact)
-
----
-
 ## 📖 About
 This repository is a collection of:
 - Core **C programming concepts**
@@ -84,8 +73,8 @@ Feel free to fork this repo, create a branch, and make a pull request.
 ---
 
 ## 📬 Contact
-- GitHub: [Ayush](https://github.com/yourusername)  
-- Email: your.email@example.com  
+- GitHub: [ashlesha03t](https://github.com/ashlesha03t)  
+- Email: ashleshatare68@gmail.com  
 
 ---
 
